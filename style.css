@@ -1,0 +1,33 @@
+h1{
+  color: rgb(245, 92, 15);
+  font-style: italic;
+}
+body{
+  background-color: rgb(243, 231, 21);
+  color: rgb(12, 24, 237);
+  padding: 20px;
+  margin: 20px;
+}
+img{
+  width: 25%;
+  height: auto;
+  padding: 90px;
+}
+button{
+  background-color: rgb(132, 227, 7);
+  color: rgb(12, 24, 237);
+  padding: 10px;
+  margin: 10px;
+}
+header{
+  background-color: rgb(12, 16, 231);
+  color: rgb(12, 24, 237);
+  padding: 10px;
+  margin: 10px;
+}
+nav{
+  background-color: rgb(25, 205, 246);
+  color: rgb(12, 24, 237);
+  padding: 10px;
+  margin: 10px;
+}

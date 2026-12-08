@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .content{
     background-color: lightblue;
     margin: 20px;
@@ -38,4 +39,46 @@ button{
 logo{
     display:grid;
     grid-template-columns: 1fr;
+=======
+.content{
+    background-color: lightblue;
+    margin: 20px;
+    display: grid;
+    grid-template-rows: 100px 500px 100px;
+    gap: 10px;
+}
+.header{
+    background-color: lightgreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.section{
+    background-color: lightyellow;
+    display: flex;
+    justify-content: flex-end;
+}
+.footer{
+    background-color: lightgray;
+    display: flex;
+    justify-content: center;
+}
+button{
+    background-color: lightcoral;
+    padding: 10px;
+    margin: 20px;
+    color: white;
+    cursor: pointer;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+logo{
+    display:grid;
+    grid-template-columns: 1fr;
+>>>>>>> 98eea71 (Repo)
 }
