@@ -1,0 +1,8 @@
+name=input("enter your name")
+roll_name=int(input("enter roll number:"))
+marks=int(input("enter marks"))
+grade=input("grade")
+print(name)
+print(roll_name)
+print(marks)
+print(grade)

@@ -1,0 +1,6 @@
+num=int(input("enter a number :"))
+num_float=float(num)
+num_string=str(num)
+print(num)
+print(num_float)
+print(num_string)

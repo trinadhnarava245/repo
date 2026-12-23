@@ -1,0 +1,5 @@
+a=int(input("enetr the num1"))
+b=int(input("enter the num2"))
+print(a>b and a<b)
+print(not(a>b))
+print(a>b or a<b)

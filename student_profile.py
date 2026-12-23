@@ -1,0 +1,8 @@
+name=str(input("enter the name"))
+roll=(input("enter the roll" ))
+age=int(input("enter the age"))
+CGPA=float(input("enter the cgpa"))
+print(name)
+print(roll)
+print(age)
+print(CGPA)
